@@ -8,3 +8,5 @@ while(counter <= 10) do
     endif;
     counter = counter + 1;
 endwhile;
+
+return;
